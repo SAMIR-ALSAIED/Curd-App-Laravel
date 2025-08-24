@@ -50,7 +50,7 @@
                   </div>
            
               
-                <input type="submit" value="save" class=" bg-primary form-control text-white "></input>
+                <button type="submit" value="" class=" bg-primary form-control text-white  "><i class="fa-solid fa-plus"></i>save</input>
               </form>
         </div>
     </div>

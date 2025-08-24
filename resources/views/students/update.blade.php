@@ -49,7 +49,7 @@
                     @enderror
                   </div>
               
-                <input type="submit" value="update" class=" bg-primary form-control text-white "></input>
+                <button type="submit" class=" bg-primary form-control text-white "><i class="fa-solid fa-pen-to-square"></i>update</button>
               </form>
         </div>
     </div>

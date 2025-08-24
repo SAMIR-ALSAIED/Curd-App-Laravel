@@ -9,7 +9,7 @@
         <div class="col-12 my-5">
             <div class="">
                 <h2 class="text-center">All Student</h2>
-                <a href="{{route('student.create')}}" class=" btn btn-primary mb-3">Add Student</a>
+                <a href="{{route('student.create')}}" class=" btn btn-primary mb-3"><i class="fa-solid fa-user-plus"></i> Add Student</a>
             </div>
 
             @if(session('success'))
@@ -42,14 +42,14 @@
                   <tr>
                     <td >{{$loop->iteration}}</td>
                     <td>{{$student->name}}</td>
-                    <td>{{$student->phone}}</td>
+                    <td>0{{$student->phone}}</td>
                     <td>{{$student->address}}</td>
                 
                   
                     <td>{{$student->created_at	}}</td>
                     <td>
-                        <a href="{{route('student.edit',["id" => $student->id])}}" class=" btn btn-info">edit</a>
-                        <a href="{{route('student.delete',["id" => $student->id ])}}" class=" btn btn-danger">delete</a>
+                        <a href="{{route('student.edit',["id" => $student->id])}}" class=" btn btn-info"><i class="fa-solid fa-pen-to-square"></i>edit</a>
+                        <a href="{{route('student.delete',["id" => $student->id ])}}" class=" btn btn-danger"><i class="fa-solid fa-trash"></i>delete</a>
                     </td>
                   </tr>
                   @endforeach
